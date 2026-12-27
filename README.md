@@ -2,6 +2,12 @@
 
 Blueprint untuk membuat game perjalanan seperti Tuwek Nang Dalan. Contohnya memakai rute fiktif tiga lajur, kendaraan penghalang, bonus waktu, dan garis finis. Grafik digambar dengan Canvas dan bisa diganti dengan Three.js saat prototipe membutuhkan dunia 3D.
 
+## Preview demo
+
+![Tangkapan layar Lintas Kota saat berkendara di rute Terminal Pagi menuju Kebun Kota](docs/preview.png)
+
+Untuk mengembangkan visual demo Canvas menjadi dunia 3D, ikuti [panduan 12 teknik grafis](docs/grafis-3d.md).
+
 ## Jalankan demo
 
 Butuh Node.js 18 atau lebih baru. Jalankan dari folder ini, lalu buka http://127.0.0.1:4187/ di browser.
