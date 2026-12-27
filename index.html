@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="id">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lintas Kota Starter</title>
+<link rel="stylesheet" href="./style.css">
+<main>
+  <header><h1>Lintas Kota</h1><p id="route"></p></header>
+  <canvas id="track" width="720" height="440" aria-label="Jalan dengan tiga lajur"></canvas>
+  <div class="status"><span id="distance"></span><span id="time"></span><span id="hits"></span></div>
+  <p id="message" role="status">Capai garis finis. Hindari kendaraan dan ambil bonus waktu.</p>
+  <div class="controls">
+    <button id="left" type="button" aria-label="Geser ke kiri">←</button>
+    <button id="start" type="button">Mulai</button>
+    <button id="right" type="button" aria-label="Geser ke kanan">→</button>
+  </div>
+  <p class="hint">Pakai tombol di layar atau panah kiri dan kanan.</p>
+</main>
+<script type="module" src="./game.js"></script>
+</html>
