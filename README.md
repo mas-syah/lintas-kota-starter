@@ -8,6 +8,8 @@ Blueprint untuk membuat game perjalanan seperti Tuwek Nang Dalan. Contohnya mema
 
 Untuk mengembangkan visual demo Canvas menjadi dunia 3D, ikuti [panduan 12 teknik grafis](docs/grafis-3d.md).
 
+Lihat juga [cara membuat ilustrasi layar muat dengan Gemini](docs/loading-screen-gemini.md), lengkap dengan contoh prompt.
+
 ## Jalankan demo
 
 Butuh Node.js 18 atau lebih baru. Jalankan dari folder ini, lalu buka http://127.0.0.1:4187/ di browser.
